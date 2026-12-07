@@ -1,0 +1,8 @@
+descricao: Imposto de Renda Pessoa Física Mínimo (altas rendas)
+fonte_legal: Lei 9.250/1995 art. 16-A (incluído pela Lei 15.270/2025)
+versoes:
+  - vigencia_inicio: 2026-01-01
+    renda_minima: 600000.00
+    renda_aliquota_maxima: 1200000.00
+    aliquota_maxima: 10.0
+    observacao: Estimativa simplificada - não aplica o redutor de tributação da PJ (limite de 34%) nem todas as exclusões legais.

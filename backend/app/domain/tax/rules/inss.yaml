@@ -1,0 +1,14 @@
+descricao: INSS sobre pró-labore - sócio (contribuinte individual) e cota patronal
+fonte_legal: Lei 8.212/1991 arts. 21, 22 III e 30 §4º; Lei 10.666/2003 art. 4º; Portaria Interministerial MPS/MF de jan/2026; Decreto 12.797/2025 (salário mínimo)
+versoes:
+  - vigencia_inicio: 2025-01-01
+    vigencia_fim: 2025-12-31
+    salario_minimo: 1518.00
+    teto: 8157.41
+    aliquota_segurado: 11.0
+    aliquota_patronal: 20.0
+  - vigencia_inicio: 2026-01-01
+    salario_minimo: 1621.00
+    teto: 8475.55
+    aliquota_segurado: 11.0
+    aliquota_patronal: 20.0

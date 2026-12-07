@@ -1,0 +1,22 @@
+descricao: Simples Nacional - Anexo IV (advocacia). CPP (INSS patronal) é recolhida fora do DAS.
+fonte_legal: LC 123/2006, art. 18 e Anexo IV (redação LC 155/2016); LC 147/2014 (inclusão da advocacia)
+versoes:
+  - vigencia_inicio: 2018-01-01
+    limite_receita_anual: 4800000.00
+    sublimite_iss: 3600000.00
+    teto_iss_efetivo: 5.0          # % máximo de ISS efetivo dentro do DAS
+    faixas:
+      # ate = limite superior da RBT12; aliquota e reparticao em %
+      - {faixa: 1, ate: 180000.00,  aliquota: 4.50,  deducao: 0.00,
+         reparticao: {IRPJ: 18.80, CSLL: 15.20, COFINS: 17.67, PIS: 3.83, ISS: 44.50}}
+      - {faixa: 2, ate: 360000.00,  aliquota: 9.00,  deducao: 8100.00,
+         reparticao: {IRPJ: 19.80, CSLL: 15.20, COFINS: 20.55, PIS: 4.45, ISS: 40.00}}
+      - {faixa: 3, ate: 720000.00,  aliquota: 10.20, deducao: 12420.00,
+         reparticao: {IRPJ: 20.80, CSLL: 15.20, COFINS: 19.73, PIS: 4.27, ISS: 40.00}}
+      - {faixa: 4, ate: 1800000.00, aliquota: 14.00, deducao: 39780.00,
+         reparticao: {IRPJ: 17.80, CSLL: 19.20, COFINS: 18.90, PIS: 4.10, ISS: 40.00}}
+      - {faixa: 5, ate: 3600000.00, aliquota: 22.00, deducao: 183780.00,
+         reparticao: {IRPJ: 18.80, CSLL: 19.20, COFINS: 18.08, PIS: 3.92, ISS: 40.00}}
+      - {faixa: 6, ate: 4800000.00, aliquota: 33.00, deducao: 828000.00,
+         reparticao: {IRPJ: 53.50, CSLL: 21.50, COFINS: 20.55, PIS: 4.45, ISS: 0.00}}
+    presuncao_lucro_isento: 32.0   # % de presunção p/ lucro distribuível sem escrituração (Res. CGSN 140, art. 145)

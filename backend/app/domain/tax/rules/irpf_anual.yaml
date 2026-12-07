@@ -1,0 +1,16 @@
+descricao: Tabela progressiva anual (ajuste DIRPF) e limites de deduções
+fonte_legal: Lei 9.250/1995; Lei 15.191/2025. VERIFICAR a tabela oficial do ano-calendário antes de cada DIRPF.
+versoes:
+  - vigencia_inicio: 2026-01-01
+    observacao: Tabela anual derivada da mensal x 12 (ano-calendário 2026, DIRPF 2027). Confirmar com publicação da RFB.
+    faixas:
+      - {ate: 29145.60, aliquota: 0.0,  deducao: 0.00}
+      - {ate: 33919.80, aliquota: 7.5,  deducao: 2185.92}
+      - {ate: 45012.60, aliquota: 15.0, deducao: 4729.92}
+      - {ate: 55976.16, aliquota: 22.5, deducao: 8105.88}
+      - {ate: null,     aliquota: 27.5, deducao: 10904.76}
+    deducao_dependente: 2275.08
+    limite_educacao: 3561.50
+    desconto_simplificado_percentual: 20.0
+    desconto_simplificado_limite: 16754.34
+    limite_pgbl_percentual: 12.0

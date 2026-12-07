@@ -1,0 +1,14 @@
+descricao: Lucro Presumido - prestação de serviços profissionais (advocacia)
+fonte_legal: Lei 9.249/1995 art. 15 §1º III 'a' e art. 20; Lei 9.430/1996; Lei 9.718/1998 (PIS/COFINS cumulativos)
+versoes:
+  - vigencia_inicio: 2000-01-01
+    presuncao_irpj: 32.0
+    presuncao_csll: 32.0
+    aliquota_irpj: 15.0
+    adicional_irpj: 10.0
+    limite_adicional_mensal: 20000.00
+    aliquota_csll: 9.0
+    aliquota_pis: 0.65
+    aliquota_cofins: 3.0
+    retencao_irrf_servicos: 1.5
+    retencao_csrf: {CSLL: 1.0, COFINS: 3.0, PIS: 0.65}

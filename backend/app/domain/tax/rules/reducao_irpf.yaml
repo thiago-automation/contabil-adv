@@ -1,0 +1,16 @@
+descricao: Redução do IRPF (isenção efetiva até R$ 5 mil/mês e redução gradual até R$ 7.350/mês)
+fonte_legal: Lei 15.270/2025 - art. 3º-A (mensal) e art. 11-A (ajuste anual) da Lei 9.250/1995
+versoes:
+  - vigencia_inicio: 2026-01-01
+    mensal:
+      isencao_ate: 5000.00
+      reducao_maxima: 312.89
+      faixa_gradual_ate: 7350.00
+      gradual_constante: 978.62
+      gradual_coeficiente: 0.133145
+    anual:
+      isencao_ate: 60000.00
+      reducao_maxima: 2694.15
+      faixa_gradual_ate: 88200.00
+      gradual_constante: 8429.73
+      gradual_coeficiente: 0.095575

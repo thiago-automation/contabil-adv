@@ -1,0 +1,12 @@
+descricao: Tabela progressiva mensal do IRPF (IRRF sobre pró-labore e Carnê-Leão)
+fonte_legal: Lei 7.713/1988 art. 4º/8º; Lei 15.191/2025 (tabela a partir de 05/2025)
+versoes:
+  - vigencia_inicio: 2025-05-01
+    faixas:
+      - {ate: 2428.80, aliquota: 0.0,  deducao: 0.00}
+      - {ate: 2826.65, aliquota: 7.5,  deducao: 182.16}
+      - {ate: 3751.05, aliquota: 15.0, deducao: 394.16}
+      - {ate: 4664.68, aliquota: 22.5, deducao: 675.49}
+      - {ate: null,    aliquota: 27.5, deducao: 908.73}
+    deducao_dependente: 189.59
+    desconto_simplificado: 607.20

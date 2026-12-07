@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+frontend/dist/
+*.db
+*.sqlite3
+backend/uploads/
+.env
+.pytest_cache/
+.ruff_cache/
+*.tsbuildinfo

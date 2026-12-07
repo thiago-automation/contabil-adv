@@ -1,0 +1,11 @@
+descricao: Tributação de lucros e dividendos pagos a pessoa física residente
+fonte_legal: Lei 9.249/1995 art. 10 e art. 6º-A (incluído pela Lei 15.270/2025)
+versoes:
+  - vigencia_inicio: 1996-01-01
+    vigencia_fim: 2025-12-31
+    limite_mensal_isento: null
+    aliquota_irrf: 0.0
+  - vigencia_inicio: 2026-01-01
+    limite_mensal_isento: 50000.00   # por PJ pagadora e por beneficiário, no mês
+    aliquota_irrf: 10.0              # incide sobre o TOTAL pago no mês quando o limite é ultrapassado
+    transicao: Lucros apurados até 2025 cuja distribuição foi aprovada até 31/12/2025 permanecem isentos (pagamento até 2028).
